@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# WebdriverIO
+.wdio/
+wdio-logs/
+
+# Test reports and results
+allure-results/
+allure-report/
+test-results/
+playwright-report/
+
+# Build output
+dist/
+coverage/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local agent instructions and tooling
+.agents/
+AGENTS.md
+
+# Local mobile app binaries
+apps/android/native-demo.apk
+apps/ios/native-demo.app/
+
+# Local browser driver binaries (not used by this framework)
+chromedriver-mobile/
+EOF
